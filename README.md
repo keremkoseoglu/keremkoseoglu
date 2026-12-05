@@ -92,11 +92,11 @@ Repository Index
     <td>Music</td>
     <td>
       ⭐️ <a href="https://github.com/keremkoseoglu/flukebox">FlukeBox</a> <sub><sup>- Cross-stream music player</sup></sub><br>
-      ⭐️ <a href="https://github.com/keremkoseoglu/Guitar-Training-Remote">Guitar Training Remote</a> <sub><sup>- Random guitar exercises</sup></sub>
+      ⭐️ <a href="https://github.com/keremkoseoglu/GTR-AI">Guitar Training Remote AI</a> <sub><sup>- Random guitar exercises</sup></sub>
     </td>
     <td>
       <sub><sup>
-      <a href="https://github.com/keremkoseoglu/igigi">Igigi</a>, <a href="https://github.com/keremkoseoglu/JTranspose">JTranspose</a>, <a href="https://github.com/keremkoseoglu/Setlist-Generator">SetList Generator</a>
+      <a href="https://github.com/keremkoseoglu/Guitar-Training-Remote">Guitar Training Remote</a>, <a href="https://github.com/keremkoseoglu/igigi">Igigi</a>, <a href="https://github.com/keremkoseoglu/JTranspose">JTranspose</a>, <a href="https://github.com/keremkoseoglu/Setlist-Generator">SetList Generator</a>
       </sup></sub>
     </td>
   </tr>
